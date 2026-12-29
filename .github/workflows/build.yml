@@ -12,7 +12,7 @@ jobs:
           distribution: temurin
           java-version: '21'
       - name: Unzip project
-        run: unzip -q -o banglar-train-3d-v2.zip -d project
+        run: unzip -q -o banglar-train-3d.zip -d project
       - name: Build debug APK
         working-directory: project
         run: |
